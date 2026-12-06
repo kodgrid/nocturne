@@ -225,3 +225,10 @@ html{scroll-behavior:smooth}
   .foot-base{flex-direction:column;gap:.4rem}
   .clients{grid-template-columns:1fr}
 }
+
+/* keep the subject in frame on narrow screens */
+@media (max-width:720px){
+  .hero__media img{object-position:38% 50%}
+  .hero h1{font-size:clamp(3rem,15vw,4.6rem)}
+  .detail-hero{padding-top:clamp(96px,14vh,140px)}
+}
