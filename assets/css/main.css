@@ -167,7 +167,7 @@ figcaption{display:flex;justify-content:space-between;gap:1rem;margin-top:.85rem
 /* prints */
 .prints{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,3vw,40px)}
 .print{display:grid;gap:.8rem}
-.print img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.print img{aspect-ratio:4/5;object-fit:cover;object-position:62% 50%;width:100%}
 .print h2{margin:0;font-family:var(--display);font-size:1.35rem;line-height:1.15}
 .print p{margin:0;font-size:.82rem;color:var(--dim)}
 .print .price{font-size:.85rem;color:var(--paper)}
